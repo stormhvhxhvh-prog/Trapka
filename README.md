@@ -151,4 +151,6 @@ The final result must be a complete working extension, not a collection of disco
 
 По коду делай а не через нано банано, учтт что это шаблон на пиксюниверс.фан
 
+1053_-10276
+
 
